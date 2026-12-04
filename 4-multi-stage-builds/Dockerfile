@@ -27,3 +27,5 @@ COPY --from=builder /install /usr/local
 COPY main.py .
 
 CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+# Docker runs in isolation it has its own network, localhost and port until you don't map the port we are unable to access it
