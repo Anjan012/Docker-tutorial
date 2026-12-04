@@ -12,3 +12,5 @@ RUN pip install -r requirements.txt
 
 # the above instructions and command will get executed only once unless any changes but if everything is all right the cbelow command only gets executed
 CMD [ "uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000" ]
+
+# docker layers: layer caching: you need to ensure that whichever layer will change the most goes in the later stage
